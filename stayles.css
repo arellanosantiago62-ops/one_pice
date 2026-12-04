@@ -1,0 +1,183 @@
+
+/* ==========================================
+   ESTILOS GENERALES - ONE PIECE
+   Diseño inspirado en el mundo de los piratas
+   ========================================== */
+
+/* Quitamos los espacios predeterminados */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos principales de toda la página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #101820;
+    color: white;
+    line-height: 1.6;
+}
+
+/* ==========================================
+   ENCABEZADO Y MENÚ PRINCIPAL
+   ========================================== */
+
+header {
+    background: linear-gradient(90deg, #000000, #bb0000);
+    padding: 25px;
+    text-align: center;
+    border-bottom: 4px solid #d4a017;
+}
+
+/* Título principal ONE PIECE */
+header h1 {
+    color: #ffd700;
+    font-size: 45px;
+    letter-spacing: 5px;
+    text-shadow: 3px 3px 5px black;
+    margin-bottom: 15px;
+}
+
+/* Contenedor del menú */
+nav {
+    margin-top: 15px;
+}
+
+/* Enlaces del menú */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0 15px;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+/* Efecto al pasar el mouse por los enlaces */
+nav a:hover {
+    color: #ffd700;
+    border-bottom: 2px solid #ffd700;
+}
+
+/* ==========================================
+   SECCIONES PRINCIPALES
+   ========================================== */
+
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Títulos de las secciones */
+h2 {
+    color: #ffcc00;
+    font-size: 30px;
+    margin: 20px 0;
+    text-transform: uppercase;
+}
+
+/* Párrafos de información */
+p {
+    color: #eeeeee;
+    font-size: 17px;
+    max-width: 800px;
+    margin: 15px auto;
+}
+
+/* ==========================================
+   BOTÓN CONOCE MÁS
+   ========================================== */
+
+button {
+    background-color: #b30000;
+    color: white;
+    border: 2px solid #ffd700;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Efecto al pasar el mouse por el botón */
+button:hover {
+    background-color: #ffd700;
+    color: #111111;
+    transform: scale(1.08);
+}
+
+/* ==========================================
+   TARJETAS DE PERSONAJES
+   ========================================== */
+
+/* Contenedor de las tarjetas */
+.character-card {
+    background: linear-gradient(145deg, #252525, #481010);
+    width: 280px;
+    margin: 25px auto;
+    padding: 20px;
+    border: 2px solid #d4a017;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.6);
+    transition: 0.3s;
+}
+
+/* Efecto al pasar el mouse por la tarjeta */
+.character-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(255, 215, 0, 0.3);
+}
+
+/* Imágenes de los personajes */
+.character-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #ffd700;
+}
+
+/* Nombre de cada personaje */
+.character-card h3 {
+    color: #ffd700;
+    font-size: 25px;
+    margin-top: 12px;
+}
+
+/* Descripción de cada personaje */
+.character-card p {
+    font-size: 15px;
+    color: #dddddd;
+}
+
+/* ==========================================
+   DISEÑO RESPONSIVO PARA CELULARES
+   ========================================== */
+
+@media (max-width: 600px) {
+
+    /* Reducimos el tamaño del título */
+    header h1 {
+        font-size: 32px;
+    }
+
+    /* Acomodamos los enlaces del menú */
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 15px;
+    }
+
+    /* Las tarjetas ocupan más espacio disponible */
+    .character-card {
+        width: 90%;
+    }
+
+    /* Ajustamos los títulos */
+    h2 {
+        font-size: 24px;
+    }
+}
